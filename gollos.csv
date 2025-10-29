@@ -1,0 +1,19 @@
+term,displayName,description,synonyms
+transaction_id,Transaction ID,"Уникальный идентификатор заказа/покупки.",order_id
+user_pseudo_id,User Pseudo ID,"Анонимный идентификатор пользователя в GA4.",
+session_id,Session ID,"Идентификатор сессии.",
+item_id,Item ID,"Идентификатор товара (SKU).",sku
+item_name,Item Name,"Название товара.",product_name
+quantity,Quantity,"Количество единиц товара в транзакции.",qty
+price,Price,"Цена за единицу товара.",
+revenue,Revenue,"Выручка по транзакции или позиции (обычно price*quantity минус скидка).",value|income
+tax,Tax,"Сумма налога по транзакции/позиции.",
+shipping,Shipping,"Стоимость доставки по транзакции.",
+discount,Discount,"Сумма скидки, применённой к позиции/транзакции.",
+currency,Currency,"Валюта операции (ISO 4217: USD, EUR, RUB и т.п.).",
+coupon,Coupon,"Промокод/купон, применённый в заказе или к товару.",
+affiliation,Affiliation,"Магазин/партнёрский канал продажи, задаваемый в e-commerce событиях.",
+refunds,Refunds,"Возвраты по транзакциям (количество/сумма).",returns
+campaign,Campaign,"Маркетинговая кампания из атрибуции (utm_campaign / session campaign).",
+source,Source,"Источник трафика (utm_source).",
+medium,Medium,"Канал трафика (utm_medium).",
